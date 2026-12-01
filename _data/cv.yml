@@ -12,6 +12,8 @@ cv:
   social_networks:
     - network: GitHub
       username: kondylidou
+    - network: ORCID
+      username: 0009-0001-9875-2627
     - network: LinkedIn
       username: ""
 
