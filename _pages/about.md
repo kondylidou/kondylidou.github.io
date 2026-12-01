@@ -12,6 +12,8 @@ profile:
     <p>Room L 103,</p>
     <p> Oettingenstr. 67</p>
     <p>80538 Munich, Germany</p>
+    <p><a href="mailto:l.kondylidou@lmu.de">l.kondylidou@lmu.de</a></p>
+    <p><a href="mailto:lydiagk@stanford.edu">lydiagk@stanford.edu</a></p>
     <p><a href="https://orcid.org/0009-0001-9875-2627">ORCID: 0009-0001-9875-2627</a></p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
